@@ -36,9 +36,25 @@
 - Learning electronics and PCB design
 - Improving my programming skills
 
-###  Featured Projects
+### Featured Projects
 
-*Coming soon — currently building and documenting projects!*
+#### 1. Hand Tracking Desktop Volume Controller
+
+A Python-based Windows application that lets users control system volume through real-time hand gestures.
+
+**Technologies:** Python · OpenCV · MediaPipe · Pycaw
+
+**Key Features:**
+- Real-time hand tracking using a webcam
+- Gesture-based volume adjustment
+- Supports both left and right hands
+- Smooth volume transitions
+- Windows system tray integration
+- Automatic camera pausing during Energy Saver mode
+
+[View Project Repository →](https://github.com/charankarthims/hand-tracking-desktop-controller)
+
+---
 
 ---
 
